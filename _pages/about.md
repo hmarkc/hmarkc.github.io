@@ -25,6 +25,7 @@ My research focuses on accelerating **AI-driven discovery** by making AI *genera
 
 
 # 🔥 News
+- *2026.11*: &nbsp;🎉🎉 [AOSpec](https://arxiv.org/pdf/2608.00881), our work on action and observation co-speculation for low-latency agent serving, was accepted to AAAI 2027!
 - *2026.09*: &nbsp;🎉🎉 [DES](https://arxiv.org/abs/2602.00879), our work on dynamic expert sharing for Mixture-of-Experts diffusion LLMs, was accepted to NeurIPS 2026!
 - *2026.08*: &nbsp;💼💼 Started a Research Internship at **ByteDance Seed** in San Jose, working on LLM-driven serving optimizations, using LLM agents to automatically optimize LLM infra.
 - *2026.03*: &nbsp;📖📖 Named as Microsoft Research Fellow for the research challenge "Steering reasoning models with test-time verification".
